@@ -1,0 +1,12 @@
+# Entornos y cachés
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
+
+# Temporales de los benchmarks
+results/_tmp/

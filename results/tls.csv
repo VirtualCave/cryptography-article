@@ -1,0 +1,8 @@
+config,family,kex,chain_sig,sct_sig,key_share,claves_publicas,firmas_certificados,certificate_verify,scts,server_bytes,client_key_share,initcwnd_bytes,fits_initcwnd,tcp_segments,note
+X25519 + ECDSA P-256,Clásica,X25519,ECDSA P-256,ECDSA P-256,32,182,144,72,144,574,32,14480,True,1,la web hasta 2024
+X25519 + RSA-2048,Clásica,X25519,RSA-2048,ECDSA P-256,32,588,512,256,144,1532,32,14480,True,2,
+X25519MLKEM768 + ECDSA P-256,Híbrida,X25519MLKEM768,ECDSA P-256,ECDSA P-256,1120,182,144,72,144,1662,1216,14480,True,2,lo habitual hoy en navegadores
+ML-KEM-768 + ML-DSA-44,Postcuántica,ML-KEM-768,ML-DSA-44,ML-DSA-44,1088,2668,4840,2420,4840,15856,1184,14480,False,11,
+ML-KEM-768 + ML-DSA-44 (SCT en ECDSA),Postcuántica,ML-KEM-768,ML-DSA-44,ECDSA P-256,1088,2668,4840,2420,144,11160,1184,14480,True,8,si los logs de CT siguen en ECDSA
+ML-KEM-768 + ML-DSA-65,Postcuántica,ML-KEM-768,ML-DSA-65,ML-DSA-65,1088,3948,6618,3309,6618,21581,1184,14480,False,15,
+ML-KEM-1024 + ML-DSA-87,Postcuántica,ML-KEM-1024,ML-DSA-87,ML-DSA-87,1568,5228,9254,4627,9254,29931,1568,14480,False,21,nivel máximo

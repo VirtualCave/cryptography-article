@@ -1,0 +1,16 @@
+kind,scheme,family,pk,ct_or_sig,ss,sk_stored,sk_expanded
+kem,RSA-2048,Clásica,294,256,32.0,1216,
+kem,RSA-3072,Clásica,422,384,32.0,1794,
+kem,ECDH P-256,Clásica,65,65,32.0,32,
+kem,X25519,Clásica,32,32,32.0,32,
+kem,ML-KEM-768,Postcuántica,1184,1088,32.0,64,2400.0
+kem,ML-KEM-1024,Postcuántica,1568,1568,32.0,64,3168.0
+kem,X25519MLKEM768,Híbrida,1216,1120,64.0,96,
+sig,RSA-PSS-2048,Clásica,294,256,,1217,
+sig,RSA-PSS-3072,Clásica,422,384,,1792,
+sig,ECDSA P-256,Clásica,65,71,,32,
+sig,Ed25519,Clásica,32,64,,32,
+sig,ML-DSA-44,Postcuántica,1312,2420,,32,2560.0
+sig,ML-DSA-65,Postcuántica,1952,3309,,32,4032.0
+sig,ML-DSA-87,Postcuántica,2592,4627,,32,4896.0
+sig,ML-DSA-44+Ed25519,Híbrida,1344,2484,,64,

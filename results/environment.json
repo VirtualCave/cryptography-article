@@ -1,0 +1,54 @@
+{
+  "timestamp": "2026-12-07T11:00:29+01:00",
+  "mode": "full",
+  "seed": 2026,
+  "argv": [
+    "src/pqcbench/__main__.py",
+    "all",
+    "--full"
+  ],
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "macos": "27.2.1",
+  "cpu": "Apple M5",
+  "hw_model": "Mac17,4",
+  "performance_cores": 4,
+  "efficiency_cores": 6,
+  "memory_gb": 24.0,
+  "power": {
+    "source": "AC Power",
+    "low_power_mode": false
+  },
+  "python": "3.13.15",
+  "packages": {
+    "cryptography": "51.0.1",
+    "qiskit": "2.6.3",
+    "qiskit-aer": "0.18.4",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "scipy": "1.18.1"
+  },
+  "pyca_openssl": "OpenSSL 4.1.1 1 Dec 2026",
+  "openssl_cli": {
+    "binary": "/opt/homebrew/bin/openssl",
+    "version": "OpenSSL 4.1.1 1 Dec 2026 (Library: OpenSSL 4.1.1 1 Dec 2026)"
+  },
+  "source_sha256": "fb7687d8af7f38022d0be3afc6c311931a0beceb1522e64be8614bbadf63748d",
+  "pid": 20071,
+  "drift": {
+    "source": "openssl speed ecdhx25519",
+    "start_ops_per_s": 59440.6,
+    "end_ops_per_s": 57888.0,
+    "change": -0.0261
+  },
+  "suites": [
+    "asym",
+    "sym",
+    "tls",
+    "openssl",
+    "shor",
+    "bb84"
+  ],
+  "duration_s": 392.2
+}
