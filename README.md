@@ -4,9 +4,6 @@ Un debate sobre el [post de @AnthropicAI del 3 de diciembre de 2026](https://x.c
 
 **VirtualCave** · Fecha de corte: 7 de diciembre de 2026 · Código: [MIT](LICENSE) · Texto y figuras: [CC BY 4.0](LICENSE-CONTENIDO.md)
 
-> [!NOTE]
-> Historia en marcha: el NIST prepara un calendario de retirada más agresivo, y los descubrimientos que motivaron los avisos siguen sin publicarse. Las cifras salen de una sola máquina ([§ 8](#8-cómo-reproducir)).
-
 ## Resumen
 
 - **Qué pasó.** Entre el 30 de noviembre y el 5 de diciembre de 2026 coincidieron unos artículos de Anthropic contra los retículos, un aviso del Gobierno de EE. UU. sobre descubrimientos criptográficos hechos con IA y una declaración de ocho tecnológicas que pide migrar cuanto antes a la criptografía postcuántica (PQC).
